@@ -242,7 +242,9 @@ public class EntityHelperImpl implements EntityHelper {
         final BeanMapper<T> beanMapper = ClassMapper.getBeanMapper(declaringClass);
         final Entity entity = beanMapper.getEntity();
 
-        return getParentPath(attributeValues) + entity.value();
+        // Same prefix as the entity-based paths (getCollectionBuilder): attribute-keyed writes
+        // (SetAttribute, UpdateAttribute, RemoveAttribute) must reach the same collection.
+        return getParentPath(attributeValues) + collectionNamePrefix + entity.value();
     }
 
     private <T> String getParentPath(final List<AttributeValue<T, ?>> attributeValues) {
