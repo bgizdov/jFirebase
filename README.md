@@ -1,3 +1,5 @@
+This project continues as firestore-mapper: https://github.com/bgizdov/firestore-mapper. jFirebase 1.6.x is frozen.
+
 # JFirebase
 
 [![](https://jitpack.io/v/bgizdov/jFirebase.svg)](https://jitpack.io/#bgizdov/jFirebase)
